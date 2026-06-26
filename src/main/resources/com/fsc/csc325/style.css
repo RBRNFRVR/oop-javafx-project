@@ -1,0 +1,181 @@
+/* ── Root ──────────────────────────────────────────────────────────────── */
+.root {
+    -fx-font-family: "Helvetica Neue", Arial, sans-serif;
+}
+
+/* ── Menu Bar ──────────────────────────────────────────────────────────── */
+.app-menu-bar {
+    -fx-background-color: #5C3510;
+    -fx-padding: 2 6 2 6;
+}
+
+.app-menu-bar .menu {
+    -fx-background-color: transparent;
+    -fx-padding: 4 10 4 10;
+}
+
+.app-menu-bar .menu:hover,
+.app-menu-bar .menu:showing {
+    -fx-background-color: #7A4A1E;
+    -fx-background-radius: 3;
+}
+
+.app-menu-bar .menu > .label {
+    -fx-text-fill: white;
+    -fx-font-size: 13px;
+}
+
+/* Dropdown menus */
+.context-menu {
+    -fx-background-color: #5C3510;
+    -fx-border-color: #3D2208;
+    -fx-border-width: 1;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.4), 6, 0, 0, 2);
+}
+
+.menu-item {
+    -fx-background-color: transparent;
+    -fx-padding: 5 15 5 15;
+}
+
+.menu-item:hover,
+.menu-item:focused {
+    -fx-background-color: #7A4A1E;
+}
+
+.menu-item > .label {
+    -fx-text-fill: white;
+    -fx-font-size: 12px;
+}
+
+.separator {
+    -fx-background-color: #7A4A1E;
+}
+
+/* ── Left Panel ────────────────────────────────────────────────────────── */
+.left-panel {
+    -fx-background-color: #C49230;
+}
+
+.profile-placeholder {
+    -fx-background-color: #8B7355;
+    -fx-background-radius: 55;
+    -fx-border-radius: 55;
+    -fx-border-color: #6B5335;
+    -fx-border-width: 2;
+    -fx-min-width: 110;
+    -fx-min-height: 110;
+    -fx-max-width: 110;
+    -fx-max-height: 110;
+}
+
+/* ── TableView ─────────────────────────────────────────────────────────── */
+.data-table {
+    -fx-background-color: white;
+    -fx-border-color: #d0d0d0;
+    -fx-border-width: 0;
+    -fx-padding: 0;
+}
+
+.data-table .column-header-background {
+    -fx-background-color: #e6e6e6;
+}
+
+.data-table .column-header {
+    -fx-background-color: #e6e6e6;
+    -fx-border-color: #cccccc;
+    -fx-border-width: 0 1 1 0;
+    -fx-size: 30;
+}
+
+.data-table .column-header .label {
+    -fx-text-fill: #333333;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-alignment: center-left;
+    -fx-padding: 0 5 0 5;
+}
+
+.data-table .filler {
+    -fx-background-color: #e6e6e6;
+    -fx-border-color: #cccccc;
+    -fx-border-width: 0 0 1 0;
+}
+
+.table-row-cell {
+    -fx-background-color: white;
+    -fx-border-color: transparent transparent #eeeeee transparent;
+    -fx-border-width: 0 0 1 0;
+    -fx-cell-size: 28px;
+}
+
+.table-row-cell:odd {
+    -fx-background-color: #fafafa;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #3c7ebf;
+}
+
+.table-row-cell:selected .table-cell {
+    -fx-text-fill: white;
+}
+
+.table-cell {
+    -fx-text-fill: #222222;
+    -fx-font-size: 12px;
+    -fx-padding: 4 6 4 6;
+    -fx-border-color: transparent #eeeeee transparent transparent;
+    -fx-border-width: 0 1 0 0;
+}
+
+.data-table .placeholder > .label {
+    -fx-text-fill: #999999;
+    -fx-font-size: 14px;
+}
+
+/* ── Right Panel ───────────────────────────────────────────────────────── */
+.right-panel {
+    -fx-background-color: #7ECC00;
+}
+
+/* ── Text Fields ───────────────────────────────────────────────────────── */
+.input-field {
+    -fx-background-color: white;
+    -fx-background-radius: 3;
+    -fx-border-color: #55AA00;
+    -fx-border-width: 2;
+    -fx-border-radius: 3;
+    -fx-pref-height: 30;
+    -fx-font-size: 12px;
+    -fx-prompt-text-fill: #aaaaaa;
+    -fx-text-fill: #222222;
+    -fx-padding: 3 6 3 6;
+}
+
+.input-field:focused {
+    -fx-border-color: #33BB00;
+    -fx-background-color: #f9fff4;
+}
+
+/* ── Buttons ───────────────────────────────────────────────────────────── */
+.action-button {
+    -fx-background-color: #C49230;
+    -fx-text-fill: white;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-pref-height: 40;
+    -fx-background-radius: 5;
+    -fx-border-radius: 5;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.25), 3, 0, 0, 1);
+}
+
+.action-button:hover {
+    -fx-background-color: #B07E20;
+}
+
+.action-button:pressed {
+    -fx-background-color: #9A6C10;
+    -fx-effect: none;
+}
